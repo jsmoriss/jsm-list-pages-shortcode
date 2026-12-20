@@ -47,7 +47,7 @@ if ( ! class_exists( 'JsmLpsc' ) ) {
 			add_filter( 'list_pages_shortcode_excerpt', array( 'JsmLpsc', 'excerpt_filter' ) );
 		}
 
-		public static function &get_instance() {
+		public static function get_instance() {
 
 			if ( null === self::$instance ) {
 
